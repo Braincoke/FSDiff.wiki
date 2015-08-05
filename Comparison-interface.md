@@ -26,6 +26,8 @@ The breadcrumbs is updated whenever you double-click on a file or a directory in
 
 On the left hand side of the window you have the explorer tab and the project tab. The explorer tab allows you to browse the comparison.
 
+#### Status pills
+
 In front of each directory in the explorer tab you will see at least one coloured circle. This circle indicates the status of the directory. A directory can have multiple statuses and they can be:
 * Matched (grey circle)
 * Modified (golden circle)
@@ -39,6 +41,16 @@ For instance a directory with the "Created" circle indicates that this directory
 </p>
 
 A file has only one status and you can see it with the coloured square displayed next to the file name.
+
+#### Explorer filter
+
+The explorer possess its own filter. You can display the filter by clicking on the filter icon (the icon that looks like a funnel).
+
+By checking a status in the filter options you allow the status to be displayed. For instance if you only check the "Created" status, you will only get folders that contains created files, and these folders will only display created files.
+
+<p align="center">
+<img src="https://github.com/Braincoke/FSDiff-Wiki-Resources/blob/master/images/comparison_interface/explorer_filter.gif" height="400"/>
+</p>
 
 ### Project tab
 
