@@ -10,9 +10,9 @@ Whether you opened an existing project or created a new one, you will eventually
 The search field allows you to filter files. At the moment no regular expression filtering is implemented. The search will filter files containing the search term in their path. To apply the filter, press enter.
 
 For example if you search the term `documents`, the search listing could output the following files:
-* C:\Users\Braincoke\**documents**\github.txt
+* C:\\Users\Braincoke\\**documents**\\github.txt
 * home/braincoke/documents/github.txt
-* C:\Program Files (x86)\Java\lib\javafx\documents.xml
+* C:\\Program Files (x86)\\Java\lib\\javafx\\documents.xml
 
 In addition to the search term, you can filter matched, modified, deleted and created files. To do so click on the filter icon in the search field and check the status you would like to see displayed in the results.
 
@@ -40,7 +40,7 @@ A file has only one status and you can see it with the coloured square displayed
 
 This tab displays information about the hashed file systems and the comparison. You can open this tab by clicking on the tab named "Project Tab".
 
-### Content viewer
+### Content viewer (in development)
 
 The content viewer is placed just below the search results listing. It has two tabs: "Hex" and "Strings". The "Hex" tab displays the hexadecimal dump of the selected file. The "Strings" tab displays the output of the file run through the "strings" command, i.e. it will look in the hexdump for ASCII and UNICODE characters next to each other.
 
