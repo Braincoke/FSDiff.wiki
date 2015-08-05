@@ -9,3 +9,5 @@
  * [New file system hash](https://github.com/Braincoke/FSDiff/wiki/New-File-System-Hash)
  * [Comparison interface](https://github.com/Braincoke/FSDiff/wiki/Comparison-interface)
 * [How FSDiff works](https://github.com/Braincoke/FSDiff/wiki/How-does-it-work%3F)
+* [Building](https://github.com/Braincoke/FSDiff/wiki/)
+* [Dependencies]()
