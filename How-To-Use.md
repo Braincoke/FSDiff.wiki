@@ -6,6 +6,7 @@ As of today, you can only compare the following items:
 
 If you wish to compare image files (.raw, .img, .dd ...) you can always use [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) on Windows to mount the image then select the disk or directory from FSDiff user interface.
 
+<div id="Starting" />
 # Starting the application
 
 To start the application you first need to build the .jar from the sources. A tutorial on how to do that is provided here.
@@ -24,7 +25,7 @@ Once everything is in place, you can double-click the file `FSDiff.jar` and the 
 
 **Note:** FSDiff was built on jdk1.8_40, so you need to have Java 8 update 40 or later to run the program.
 
-
+<div id="Formats" />
 # File formats used by FSDiff (.fshx, .fscx)
 
 FSDiff does not really defines new file formats. 
@@ -34,6 +35,7 @@ fshx stands for "File System Hash XML", and fscx for "File System Comparison XML
 
 As of today there are no DTDs for the formats defined, and I do not plan on creating some. However the class `FSXmlHandler.java` is in charge of loading and saving the files and should provide enough information on how the files are built.
 
+<div id="Welcome_screen" />
 # The welcome screen
 
 The welcome screen displays three possibilities to the user:
@@ -61,6 +63,7 @@ This option provides the ability to queue he generation of multiple file systems
 
 Here you can load an existing `.fscx` file. That will directly load the Comparison interface.
 
+<div id="New_comparison" />
 # New comparison project
 
 If you chose to start a new comparison project, the first thing that will be asked of you is to fill in the project name and output directory. The project will later be saved in a `.fscx` named as the project and placed in the output directory.
@@ -83,6 +86,7 @@ Once you have done that you have to repeat the operation for the compared file s
 
 When the generation is finished you will be redirected to the comparison interface.
 
+<div id="New_hash" />
 # New file system hash
 
 If you chose to hash some file systems you will be presented the following interface:
@@ -122,6 +126,7 @@ You can the click on the "Start" button to launch the hash generation. You will 
 <img src="https://github.com/Braincoke/FSDiff-Wiki-Resources/blob/master/images/new_comparison/NewComparisonProject_04.PNG" height="400"/>
 </p>
 
+<div id="Comparison_interface" />
 # Comparison interface
 
 Whether you opened an existing project or created a new one, you will eventually see the comparison interface.
