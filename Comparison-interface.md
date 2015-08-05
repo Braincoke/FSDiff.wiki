@@ -20,7 +20,7 @@ Note that if the search field is empty, pressing Enter will have the effect to s
 
 
 <p align="center">
-<img src="https://github.com/Braincoke/FSDiff-Wiki-Resources/blob/master/images/comparison_interface/search_field.gif" height="150"/>
+<img src="https://github.com/Braincoke/FSDiff-Wiki-Resources/blob/master/images/comparison_interface/search_field.gif" height="350"/>
 </p>
 
 ### Breadcrumbs
