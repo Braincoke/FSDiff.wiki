@@ -1,3 +1,5 @@
+#### Wiki contents:
+
 * [Home](https://github.com/Braincoke/FSDiff/wiki)
 * [How to use](https://github.com/Braincoke/FSDiff/wiki/How-To-Use)
  *  Starting the application
