@@ -18,6 +18,11 @@ In addition to the search term, you can filter matched, modified, deleted and cr
 
 Note that if the search field is empty, pressing Enter will have the effect to select all files and pass them to the status filter. For instance, an empty search field with the "Matched" and "Created" status filters checked will display every "Matched" and "Created" file.
 
+
+<p align="center">
+<img src="https://github.com/Braincoke/FSDiff-Wiki-Resources/blob/master/images/comparison_interface/search_field.gif" height="150"/>
+</p>
+
 ### Breadcrumbs
 
 The breadcrumbs is updated whenever you double-click on a file or a directory in the explorer tab, or in the search results listing. The breadcrumbs allows you to quickly see the path of the selected file.
