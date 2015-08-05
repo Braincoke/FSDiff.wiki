@@ -37,6 +37,7 @@ As of today there are no DTDs for the formats defined, and I do not plan on crea
 # The welcome screen
 
 The welcome screen displays three possibilities to the user:
+
 1. Create a new comparison project
 2. Create one or multiple new file system hash files.
 3. Open a saved project
