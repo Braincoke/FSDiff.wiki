@@ -34,6 +34,10 @@ In front of each directory in the explorer tab you will see at least one coloure
 
 For instance a directory with the "Created" circle indicates that this directory holds a file (which can be in a subdirectory) that was created. If you put your mouse on the circle, it will expand into a pill showing the number of created files that the directory contains.
 
+<p align="center">
+<img src="https://github.com/Braincoke/FSDiff-Wiki-Resources/blob/master/images/comparison_interface/pills.gif" height="150"/>
+</p>
+
 A file has only one status and you can see it with the coloured square displayed next to the file name.
 
 ### Project tab
