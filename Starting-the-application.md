@@ -1,4 +1,4 @@
-To start the application you first need to build the .jar from the sources. A tutorial on how to do that is provided here.
+To start the application you first need to build the .jar from the sources. A tutorial on how to do that is provided [here](https://github.com/Braincoke/FSDiff/wiki/Building).
 
 Once you have built the project, you should have the following items in your distribution folder:
 
